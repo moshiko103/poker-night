@@ -2,10 +2,6 @@
 
 A modern poker game management application built with React and TypeScript, designed to help poker groups organize their games, manage players, track balances, and simplify settlements.
 
-**Live Demo:** [https://friendly-poker-night.netlify.app/](https://friendly-poker-night.netlify.app/)
-
-**GitHub Repository:** [https://github.com/moshiko103/poker-night](https://github.com/moshiko103/poker-night)
-
 ---
 
 ## About the Project
